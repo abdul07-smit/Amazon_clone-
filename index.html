@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon.com. Spend less. Smile more.</title>
+  <link rel="icon" type="image/x-icon" href="./Images/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="./index.js" defer></script>
+</head>
+
+<body>
+  <header class="top-nav">
+
+    <!-- Amazon Logo -->
+    <a href="#" class="logo-link">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon" class="amazon-logo" />
+    </a>
+
+    <!-- Deliver To -->
+    <a href="#" class="deliver-to">
+      <span class="deliver-top">Deliver to</span>
+      <span class="deliver-bottom">
+        <svg width="12" height="14" viewBox="0 0 12 16" fill="#fff">
+          <path
+            d="M6 0C3.24 0 1 2.24 1 5c0 3.75 5 11 5 11s5-7.25 5-11c0-2.76-2.24-5-5-5zm0 6.5C5.17 6.5 4.5 5.83 4.5 5S5.17 3.5 6 3.5 7.5 4.17 7.5 5 6.83 6.5 6 6.5z" />
+        </svg>
+        Pakistan
+      </span>
+    </a>
+
+    <!-- Search Bar -->
+    <div class="search-bar">
+      <div class="search-category">
+        <select>
+          <option>All</option>
+          <option>Books</option>
+          <option>Electronics</option>
+          <option>Clothing</option>
+          <option>Toys</option>
+        </select>
+        <svg width="8" height="6" viewBox="0 0 8 6" fill="#555">
+          <path d="M0 0l4 6 4-6z" />
+        </svg>
+      </div>
+      <input type="text" placeholder="Search Amazon" class="search-input" />
+      <button class="search-btn" aria-label="Search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.5"
+          stroke-linecap="round">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Right side items -->
+    <div class="nav-right">
+
+      <!-- Language selector -->
+      <div class="nav-item" id="langItem">
+        <div class="lang-trigger">
+          <img src="https://flagcdn.com/w20/us.png" alt="EN" class="flag-icon" />
+          <span class="lang-text">EN</span>
+          <svg width="8" height="6" viewBox="0 0 8 6" fill="#fff">
+            <path d="M0 0l4 6 4-6z" />
+          </svg>
+        </div>
+
+        <!-- Language dropdown -->
+        <div class="dropdown lang-dropdown" id="langDropdown">
+          <p class="dropdown-section-title">Change language</p>
+          <label class="radio-option">
+            <input type="radio" name="lang" checked /> English - EN
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="lang" /> español - ES
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="lang" /> العربية - AR
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="lang" /> Deutsch - DE
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="lang" /> עברית - HE
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="lang" /> 한국어 - KO
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="lang" /> português - PT
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="lang" /> 中文 (简体) - ZH
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="lang" /> 中文 (繁體) - ZH
+          </label>
+
+          <p class="dropdown-section-title" style="margin-top:14px;">Change currency</p>
+          <label class="radio-option">
+            <input type="radio" name="currency" checked /> PKR - Pakistani Rupee
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="currency" /> $ - USD - US Dollar
+          </label>
+          <a href="#" class="dropdown-see-all">See all</a>
+
+          <div class="dropdown-shopping-on">
+            <img src="https://flagcdn.com/w20/us.png" alt="US" />
+            <span>You are shopping on <strong>Amazon.com</strong></span>
+          </div>
+          <a href="#" class="dropdown-change-country">Change country/region.</a>
+        </div>
+      </div>
+
+      <!-- Account & Lists -->
+      <div class="nav-item" id="accountItem">
+        <div class="account-trigger">
+          <span class="nav-top">Hello, sign in</span>
+          <span class="nav-bottom">Account &amp; Lists
+            <svg width="8" height="6" viewBox="0 0 8 6" fill="#fff">
+              <path d="M0 0l4 6 4-6z" />
+            </svg>
+          </span>
+        </div>
+
+        <!-- Account dropdown -->
+        <div class="dropdown account-dropdown" id="accountDropdown">
+          <div class="account-signin">
+            <a href="#" class="signin-btn">Sign in</a>
+            <p class="new-customer">New customer? <a href="#">Start here.</a></p>
+          </div>
+          <div class="account-lists-grid">
+            <div class="account-col">
+              <h4>Your Lists</h4>
+              <a href="#">Create a List</a>
+              <a href="#">Find a List or Registry</a>
+            </div>
+            <div class="account-col">
+              <h4>Your Account</h4>
+              <a href="#">Account</a>
+              <a href="#">Orders</a>
+              <a href="#">Recommendations</a>
+              <a href="#">Browsing History</a>
+              <a href="#">Your Shopping preferences</a>
+              <a href="#">Watchlist</a>
+              <a href="#">Video Purchases &amp; Rentals</a>
+              <a href="#">Kindle Unlimited</a>
+              <a href="#">Content &amp; Devices</a>
+              <a href="#">Subscribe &amp; Save Items</a>
+              <a href="#">Memberships &amp; Subscriptions</a>
+              <a href="#">Music Library</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Returns & Orders -->
+      <a href="#" class="nav-item nav-item--link">
+        <span class="nav-top">Returns</span>
+        <span class="nav-bottom">&amp; Orders</span>
+      </a>
+
+      <!-- Cart -->
+      <a href="#" class="cart-link nav-item">
+        <div class="cart-icon-wrap">
+          <span class="cart-count">0</span>
+          <svg width="34" height="30" viewBox="0 0 40 34" fill="#fff">
+            <path
+              d="M14 27c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm16 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM4 2H1V0h5l.7 3H39l-3.5 14H12.5L10 6H4V2zm8.5 13h21l2.5-10H9.3l1.2 10z" />
+          </svg>
+        </div>
+        <span class="cart-text">Cart</span>
+      </a>
+
+    </div>
+  </header>
+
+  <!-- ═══════════════ BOTTOM NAVBAR ═══════════════ -->
+  <nav class="bottom-nav">
+    <div class="bottom-nav-inner">
+      <a href="#" class="bottom-nav-item bottom-nav-item--all">
+        <svg width="16" height="12" viewBox="0 0 18 14" fill="#fff">
+          <rect width="18" height="2" />
+          <rect y="6" width="18" height="2" />
+          <rect y="12" width="18" height="2" />
+        </svg>
+        All
+      </a>
+      <a href="#" class="bottom-nav-item">Today's Deals</a>
+      <a href="#" class="bottom-nav-item">Gift Cards</a>
+      <a href="#" class="bottom-nav-item">Sell</a>
+      <a href="#" class="bottom-nav-item">Registry</a>
+      <a href="#" class="bottom-nav-item">Prime Video</a>
+      <a href="#" class="bottom-nav-item">Customer Service</a>
+    </div>
+  </nav>
+
+
+<section class="hero-slider">
+
+  
+  <button class="slider-btn slider-btn--prev" id="sliderPrev">
+  <svg width="30" height="50" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="20 4 4 20 20 36"></polyline>
+  </svg>
+</button>
+
+  
+  <div class="slides-track" id="slidesTrack">
+    
+    <div class="slide active">
+      <img src="./Images/kitchen-essentials.jpg" alt="Slide 1" />
+    </div>
+    
+    <div class="slide">
+      <img src="./Images/toys-for-little-ones.jpg" alt="Slide 2" />
+    </div>
+    
+    <div class="slide">
+      <img src="./Images/gaming-store.jpg" alt="Slide 3" />
+    </div>
+  </div>
+
+  <button class="slider-btn slider-btn--next" id="sliderNext">
+  <svg width="30" height="50" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="4 4 20 20 4 36"></polyline>
+  </svg>
+</button>
+
+</section>
+
+<!-- ═══════════════ PRODUCT GRID ═══════════════ -->
+<section class="product-grid">
+
+  <!-- Card 1: Get your game on -->
+  <div class="prod-card">
+    <h2 class="prod-card-title">Get your game on</h2>
+    <div class="prod-card-single-img">
+      <!-- replace src -->
+      <img src="./Images/first-card-image.jpg" alt="Gaming" />
+    </div>
+    <a href="#" class="prod-card-link">Shop gaming</a>
+  </div>
+
+  <!-- Card 2: New home arrivals -->
+  <div class="prod-card">
+    <h2 class="prod-card-title">New home arrivals under $50</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card">
+        <!-- replace src -->
+        <img src="./Images/2nd-card-1st-image-kitchen.jpg" alt="Kitchen & Dining" />
+        <p>Kitchen &amp; Dining</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/2nd-card-2ndimage-.jpg" alt="Home Improvement" />
+        <p>Home Improvement</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/2ndcard-third-image.jpg" alt="Décor" />
+        <p>Décor</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/2nd-card-4th-image-bedding.jpg" alt="Bedding & Bath" />
+        <p>Bedding &amp; Bath</p>
+      </div>
+    </div>
+    <a href="#" class="prod-card-link">Shop the latest from Home</a>
+  </div>
+
+  <!-- Card 3: Shop Fashion -->
+  <div class="prod-card">
+    <h2 class="prod-card-title">Shop Fashion for less</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card">
+        <img src="Images/3rdcard-1.jpg" alt="Jeans" />
+        <p>Jeans under $50</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/3rd-card2.jpg" alt="Tops" />
+        <p>Tops under $25</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/3rdcard-3.jpg" alt="Dresses" />
+        <p>Dresses under $30</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/3rd-card-4.jpg" alt="Shoes" />
+        <p>Shoes under $50</p>
+      </div>
+    </div>
+    <a href="#" class="prod-card-link">See all deals</a>
+  </div>
+
+  <!-- Card 4: Kitchen appliances -->
+  <div class="prod-card">
+    <h2 class="prod-card-title">Top categories in Kitchen appliances</h2>
+    <div class="prod-card-kitchen">
+      <!-- Large image -->
+      <div class="kitchen-large">
+        <img src="./Images/4thcard-1.jpg" alt="Cooker" />
+        <p>Cooker</p>
+      </div>
+      <!-- 3 small images -->
+      <div class="kitchen-small-row">
+        <div class="mini-card">
+          <img src="./Images/4th-2.jpg" alt="Coffee" />
+          <p>Coffee</p>
+        </div>
+        <div class="mini-card">
+          <img src="./Images/4th-3.jpg" alt="Pots" />
+          <p>Pots and...</p>
+        </div>
+        <div class="mini-card">
+          <img src="./Images/4th-4.jpg" alt="Kettles" />
+          <p>Kettles</p>
+        </div>
+      </div>
+    </div>
+    <a href="#" class="prod-card-link">Explore all products in Kitchen</a>
+  </div>
+
+</section>
+
+<!-- ═══════════════ BEST SELLERS CAROUSEL ═══════════════ -->
+<section class="bestsellers">
+  <div class="bestsellers-inner">
+
+    <h2 class="bestsellers-title">Best Sellers in Clothing, Shoes &amp; Jewelry</h2>
+
+    <div class="carousel-wrap" id="carouselWrap">
+
+      <!-- Left arrow — hidden by default, shows on hover -->
+      <button class="carousel-btn carousel-btn--prev" id="carouselPrev" aria-label="Previous">
+        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 1 1 9 9 17"/>
+        </svg>
+      </button>
+
+      <!-- Scrollable track -->
+      <div class="carousel-track" id="carouselTrack">
+
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/card-1.jpg" alt="Product 1" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/card2.jpg" alt="Product 2" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/card3.jpg" alt="Product 3" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/card4.jpg" alt="Product 4" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/card5.jpg" alt="Product 5" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/card6.jpg" alt="Product 6" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/card7.jpg" alt="Product 7" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/card8.jpg" alt="Product 8" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/card9.jpg" alt="Product 9" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/card10.jpg" alt="Product 10" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/card11.jpg" alt="Product 11" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/card12.jpg" alt="Product 12" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/13.jpg" alt="Product 13" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/14.jpg" alt="Product 14" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/15.jpg" alt="Product 15" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/./first carousel/16.jpg" alt="Product 16" /></a>
+    
+      </div>
+
+      <!-- Right arrow -->
+      <button class="carousel-btn carousel-btn--next" id="carouselNext" aria-label="Next">
+        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="1 1 9 9 1 17"/>
+        </svg>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ BEST SELLERS — COMPUTERS ═══════════════ -->
+<section class="bestsellers">
+  <div class="bestsellers-inner">
+
+    <h2 class="bestsellers-title">Best Sellers in Computers &amp; Accessories</h2>
+
+    <div class="carousel-wrap">
+
+      <button class="carousel-btn carousel-btn--prev" aria-label="Previous">
+        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 1 1 9 9 17"/>
+        </svg>
+      </button>
+
+      <div class="carousel-track">
+        <a href="#" class="carousel-item"><img src="./Images/second carousel/1.jpg" alt="Product 1" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/second carousel/2.jpg" alt="Product 2" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/second carousel/3.jpg" alt="Product 3" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/second carousel/4.jpg" alt="Product 4" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/second carousel/5.jpg" alt="Product 5" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/second carousel/6.jpg" alt="Product 6" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/second carousel/7.jpg" alt="Product 7" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/second carousel//8.jpg" alt="Product 8" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/second carousel/9.jpg" alt="Product 9" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/second carousel/10.jpg" alt="Product 10" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/second carousel/11.jpg" alt="Product 11" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/second carousel/12.jpg" alt="Product 12" /></a>
+        <a href="#" class="carousel-item"><img src="./Images/second carousel/13.jpg" alt="Product 13" /></a>
+      </div>
+
+      <button class="carousel-btn carousel-btn--next" aria-label="Next">
+        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="1 1 9 9 1 17"/>
+        </svg>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CATEGORY CARDS ═══════════════ -->
+<section class="product-grid">
+
+  <!-- Card 1: Family -->
+  <div class="prod-card">
+    <h2 class="prod-card-title">Have more fun with family</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card">
+        <img src="./Images/second grid/1.jpg" alt="Outdoor Play Sets" />
+        <p>Outdoor Play Sets</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/second grid/2.jpg" alt="Learning Toys" />
+        <p>Learning Toys</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/second grid/3.jpg" alt="Action Figures" />
+        <p>Action Figures</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/second grid/4.jpg" alt="Pretend Play Toys" />
+        <p>Pretend Play Toys</p>
+      </div>
+    </div>
+    <a href="#" class="prod-card-link">See more</a>
+  </div>
+
+  <!-- Card 2: Fitness -->
+  <div class="prod-card">
+    <h2 class="prod-card-title">Gear up to get fit</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card">
+        <img src="./Images/second grid/5.jpg" alt="Clothing" />
+        <p>Clothing</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/second grid/6.jpg" alt="Trackers" />
+        <p>Trackers</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/second grid/7.jpg" alt="Equipment" />
+        <p>Equipment</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/second grid/8.jpg" alt="Deals" />
+        <p>Deals</p>
+      </div>
+    </div>
+    <a href="#" class="prod-card-link">Discover more</a>
+  </div>
+
+  <!-- Card 3: Gaming -->
+  <div class="prod-card">
+    <h2 class="prod-card-title">Gaming merchandise</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card">
+        <img src="./Images/second grid/9.jpg" alt="Apparel" />
+        <p>Apparel</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/second grid/10.jpg" alt="Hats" />
+        <p>Hats</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/second grid/11.jpg" alt="Action figures" />
+        <p>Action figures</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/second grid/12.jpg" alt="Mugs" />
+        <p>Mugs</p>
+      </div>
+    </div>
+    <a href="#" class="prod-card-link">See more</a>
+  </div>
+
+  <!-- Card 4: Travel -->
+  <div class="prod-card">
+    <h2 class="prod-card-title">Most-loved travel essentials</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card">
+        <img src="./Images/second grid/13.jpg" alt="Backpacks" />
+        <p>Backpacks</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/second grid/14.jpg" alt="Suitcases" />
+        <p>Suitcases</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/second grid/15.jpg" alt="Accessories" />
+        <p>Accessories</p>
+      </div>
+      <div class="mini-card">
+        <img src="./Images/second grid/16.jpg" alt="Handbags" />
+        <p>Handbags</p>
+      </div>
+    </div>
+    <a href="#" class="prod-card-link">Discover more</a>
+  </div>
+
+</section>
+
+<!-- ═══════════════ TOP PICKS CAROUSEL ═══════════════ -->
+<section class="bestsellers">
+  <div class="bestsellers-inner">
+    <h2 class="bestsellers-title">Top picks for Pakistan</h2>
+    <div class="carousel-wrap">
+      <button class="carousel-btn carousel-btn--prev" aria-label="Previous">
+        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 1 1 9 9 17"/></svg>
+      </button>
+      <div class="carousel-track">
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/61IQUadfGEL._AC_SY200_.jpg" alt="Product 1" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/61cUIJInYES._AC_SY200_.jpg" alt="Product 2" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/81WnP5AMq7L._AC_SY200_.jpg" alt="Product 3" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/714VRmqcVmL._AC_SY200_.jpg" alt="Product 4" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/61TcjJ4qDZL._AC_SY200_.jpg" alt="Product 5" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/81XPDrUh9sL._AC_SY200_.jpg" alt="Product 6" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/715rFhZpV0L._AC_SY200_.jpg" alt="Product 7" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/61gHRyBb8aL._AC_SY200_.jpg" alt="Product 8" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/61gHRyBb8aL._AC_SY200_.jpg" alt="Product 9" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/51N2qVDsS8L._AC_SY200_.jpg" alt="Product 10" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/81ZYVwy1KOL._AC_SY200_.jpg" alt="Product 11" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71svBc2TCpL._AC_SY200_.jpg" alt="Product 12" /></a>
+      </div>
+      <button class="carousel-btn carousel-btn--next" aria-label="Next">
+        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 1 9 9 1 17"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ TOP SELLERS TOYS CAROUSEL ═══════════════ -->
+<section class="bestsellers">
+  <div class="bestsellers-inner">
+    <h2 class="bestsellers-title">Top Sellers in Toys for you</h2>
+    <div class="carousel-wrap">
+      <button class="carousel-btn carousel-btn--prev" aria-label="Previous">
+        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 1 1 9 9 17"/></svg>
+      </button>
+      <div class="carousel-track">
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71lt+5nxtjL._AC_SY200_.jpg" alt="Product 1" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71OSQL0a5qL._AC_SY200_.jpg" alt="Product 2" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/7105bo8WeFL._AC_SY200_.jpg" alt="Product 3" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/61fAVB2noeL._AC_SY200_.jpg" alt="Product 4" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/813SMrP-g1L._AC_SY200_.jpg" alt="Product 5" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/81X6kVEO4DL._AC_SY200_.jpg" alt="Product 6" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/8160QjpuoOL._AC_SY200_.jpg" alt="Product 7" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/81o6wLEZP+L._AC_SY200_.jpg" alt="Product 8" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/61FPX0fNq3L._AC_SY200_.jpg" alt="Product 9" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71eEmTeMSuL._AC_SY200_.jpg" alt="Product 10" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/61dfmkKoy7L._AC_SY200_.jpg" alt="Product 11" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71g+WNHZHOL._AC_SY200_.jpg" alt="Product 12" /></a>
+      </div>
+      <button class="carousel-btn carousel-btn--next" aria-label="Next">
+        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 1 9 9 1 17"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CATEGORY CARDS 2 ═══════════════ -->
+<section class="product-grid">
+
+  <!-- Card 1: Beauty -->
+  <div class="prod-card">
+    <h2 class="prod-card-title">Level up your beauty routine</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Make-up._SY116_CB558654384_.jpg" alt="Makeup" />
+        <p>Makeup</p>
+      </div>
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Brushes._SY116_CB558654384_.jpg" alt="Brushes" />
+        <p>Brushes</p>
+      </div>
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Sponges._SY116_CB558654384_.jpg" alt="Sponges" />
+        <p>Sponges</p>
+      </div>
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Mirrors._SY116_CB558654384_.jpg" alt="Mirrors" />
+        <p>Mirrors</p>
+      </div>
+    </div>
+    <a href="#" class="prod-card-link">See more</a>
+  </div>
+
+  <!-- Card 2: PC -->
+  <div class="prod-card">
+    <h2 class="prod-card-title">Level up your PC here</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Laptop._SY116_CB549022351_.jpg" alt="Laptops" />
+        <p>Laptops</p>
+      </div>
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_PC._SY116_CB549022351_.jpg" alt="PCs" />
+        <p>PCs</p>
+      </div>
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Hard_Drives._SY116_CB549022351_.jpg" alt="Hard Drives" />
+        <p>Hard Drives</p>
+      </div>
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Monitors._SY116_CB549022351_.jpg" alt="Monitors" />
+        <p>Monitors</p>
+      </div>
+    </div>
+    <a href="#" class="prod-card-link">Discover more</a>
+  </div>
+
+  <!-- Card 3: Watches -->
+  <div class="prod-card">
+    <h2 class="prod-card-title">Most-loved watches</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/WomenWatches_1x._SY116_CB564394432_.jpg" alt="Women" />
+        <p>Women</p>
+      </div>
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/MenWatches_1x._SY116_CB564394432_.jpg" alt="Men" />
+        <p>Men</p>
+      </div>
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/GirlWatches_1x._SY116_CB564394432_.jpg" alt="Girls" />
+        <p>Girls</p>
+      </div>
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/BoyWatches_1x._SY116_CB564394432_.jpg" alt="Boys" />
+        <p>Boys</p>
+      </div>
+    </div>
+    <a href="#" class="prod-card-link">Discover more</a>
+  </div>
+
+  <!-- Card 4: Deals -->
+  <div class="prod-card">
+    <h2 class="prod-card-title">Deals on top categories</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/BoyWatches_1x._SY116_CB564394432_.jpg" alt="Books" />
+        <p>Books</p>
+      </div>
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Fashion._SY116_CB549022351_.jpg" alt="Fashion" />
+        <p>Fashion</p>
+      </div>
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Desktops._SY116_CB549022351_.jpg" alt="PC" />
+        <p>PC</p>
+      </div>
+      <div class="mini-card">
+        <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Beauty._SY116_CB549022351_.jpg" alt="Beauty" />
+        <p>Beauty</p>
+      </div>
+    </div>
+    <a href="#" class="prod-card-link">Discover more</a>
+  </div>
+
+</section>
+
+<section class="bestsellers">
+  <div class="bestsellers-inner">
+    <h2 class="bestsellers-title">Best Sellers in Beauty & Personal Care</h2>
+    <div class="carousel-wrap">
+      <button class="carousel-btn carousel-btn--prev" aria-label="Previous">
+        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 1 1 9 9 17"/></svg>
+      </button>
+      <div class="carousel-track">
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/51ubxqzNGIL._AC_SY200_.jpg" alt="Product 1" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/61p+1+md+8L._AC_SY200_.jpg" alt="Product 2" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/612HeyYXOnL._AC_SY200_.jpg" alt="Product 3" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/612Sk3idapL._AC_SY200_.jpg" alt="Product 4" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71eFYqXRGoL._AC_SY200_.jpg" alt="Product 5" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/61Cn1ooILhL._AC_SY200_.jpg" alt="Product 6" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71MQo8pHmBL._AC_SY200_.jpg" alt="Product 7" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71klB9KjwIL._AC_SY200_.jpg" alt="Product 8" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71UKDMdW3KL._AC_SY200_.jpg" alt="Product 9" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71aXlh7do4L._AC_SY200_.jpg" alt="Product 10" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71SZsYmswwL._AC_SY200_.jpg" alt="Product 11" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/614vlOIc8YL._AC_SY200_.jpg" alt="Product 12" /></a>
+      </div>
+      <button class="carousel-btn carousel-btn--next" aria-label="Next">
+        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 1 9 9 1 17"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CARD GRID 3 ═══════════════ -->
+<section class="product-grid">
+
+  <div class="prod-card">
+    <h2 class="prod-card-title">Level up your gaming</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/CE/GamingWeek24/Homepage/DQC/CE24_SUM_GW_DQC_NW_GamingWeek_PC_v2_1x._SY116_CB558844445_.jpg" alt="PC gaming" /><p>PC gaming</p></div>
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/CE/GamingWeek24/Homepage/DQC/CE24_SUM_GW_DQC_NE_GamingWeek_Xbox_v2_1x._SY116_CB558844445_.jpg" alt="Xbox" /><p>Xbox</p></div>
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/CE/GamingWeek24/Homepage/DQC/CE24_SUM_GW_DQC_SW_GamingWeek_Sony_v2_1x._SY116_CB558844445_.jpg" alt="PlayStation" /><p>PlayStation</p></div>
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/CE/GamingWeek24/Homepage/DQC/CE24_SUM_GW_DQC_SE_GamingWeek_Nintendo_v2_1x._SY116_CB558844445_.jpg" alt="Nintendo Switch" /><p>Nintendo Switch</p></div>
+    </div>
+    <a href="#" class="prod-card-link">Shop the latest in gaming</a>
+  </div>
+
+  <div class="prod-card">
+    <h2 class="prod-card-title">Upgrade on Tech</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/us-manual-merchandising/RBS-in-house-Graphics/PC_186x116._SY116_CB561026793_.jpg" alt="PC" /><p>PC</p></div>
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/us-manual-merchandising/RBS-in-house-Graphics/Wireless_186x116._SY116_CB561026793_.jpg" alt="Wireless" /><p>Wireless</p></div>
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/US-hq/2024/img/Consumer_Electronics/XCM_CUTTLE_1708672_3706051_186x116_1X_en_US._SY116_CB561559219_.jpg" alt="Software" /><p>Software</p></div>
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/us-manual-merchandising/RBS-in-house-Graphics/HomeEntertainment_186x116._SY116_CB561026793_.jpg" alt="Home entertainment" /><p>Home entertainment</p></div>
+    </div>
+    <a href="#" class="prod-card-link">Shop all tech deals</a>
+  </div>
+
+  <div class="prod-card">
+    <h2 class="prod-card-title">Finds for Home</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Kitchen._SY116_CB558654384_.jpg" alt="Kitchen" /><p>Kitchen</p></div>
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Home_decor._SY116_CB558654384_.jpg" alt="Home Decor" /><p>Home Decor</p></div>
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Dining._SY116_CB558654384_.jpg" alt="Dining" /><p>Dining</p></div>
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Smart_home._SY116_CB558654384_.jpg" alt="Smart Home" /><p>Smart Home</p></div>
+    </div>
+    <a href="#" class="prod-card-link">See more</a>
+  </div>
+
+  <div class="prod-card">
+    <h2 class="prod-card-title">Explore more in Sports</h2>
+    <div class="prod-card-grid2x2">
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/Cycling_1X._SY116_CB563192628_.jpg" alt="Cycling" /><p>Cycling</p></div>
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/Running_1X._SY116_CB563192628_.jpg" alt="Running" /><p>Running</p></div>
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/ExerciseAndFitness_1X._SY116_CB563192628_.jpg" alt="Exercise & Fitness" /><p>Exercise &amp; Fitness</p></div>
+      <div class="mini-card"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/Golf_1X._SY116_CB563192628_.jpg" alt="Golf" /><p>Golf</p></div>
+    </div>
+    <a href="#" class="prod-card-link">Explore more</a>
+  </div>
+
+</section>
+
+<!-- ═══════════════ HOME & KITCHEN CAROUSEL ═══════════════ -->
+<section class="bestsellers">
+  <div class="bestsellers-inner">
+    <h2 class="bestsellers-title">Best Sellers in Home &amp; Kitchen</h2>
+    <div class="carousel-wrap">
+      <button class="carousel-btn carousel-btn--prev" aria-label="Previous">
+        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 1 1 9 9 17"/></svg>
+      </button>
+      <div class="carousel-track">
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/61o6SkL3DOL._AC_SY200_.jpg" alt="Product 1" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/718RbhzhVbL._AC_SY200_.jpg" alt="Product 2" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71Si2QlAb3L._AC_SY200_.jpg" alt="Product 3" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/81Cn1+lUraL._AC_SY200_.jpg" alt="Product 4" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/81Cn1+lUraL._AC_SY200_.jpg" alt="Product 5" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71oERUaDzWL._AC_SY200_.jpg" alt="Product 6" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71oqfMsZf6L._AC_SY200_.jpg" alt="Product 7" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/619C-vVJjdL._AC_SY200_.jpg" alt="Product 8" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71lylM-9P4L._AC_SY200_.jpg" alt="Product 9" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71kHwy9jklL._AC_SY200_.jpg" alt="Product 10" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/91YrLTBnMcL._AC_SY200_.jpg" alt="Product 11" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/81p7GAw1qbL._AC_SY200_.jpg" alt="Product 12" /></a>
+        <a href="#" class="carousel-item"><img src="https://m.media-amazon.com/images/I/71gv46SSzvL._AC_SY200_.jpg" alt="Product 13" /></a>
+      </div>
+      <button class="carousel-btn carousel-btn--next" aria-label="Next">
+        <svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 1 9 9 1 17"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SIGN IN BANNER ═══════════════ -->
+<section class="signin-banner">
+  <h2 class="signin-banner-title">See personalized recommendations</h2>
+  <a href="#" class="signin-banner-btn">Sign in</a>
+  <p class="signin-banner-new">New customer? <a href="#">Start here.</a></p>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop">Back to top</button>
+
+<!-- Main footer -->
+<footer class="footer-main">
+  <div class="footer-cols">
+
+    <div class="footer-col">
+      <h3>Get to Know Us</h3>
+      <a href="#">Careers</a>
+      <a href="#">Blog</a>
+      <a href="#">About Amazon</a>
+      <a href="#">Investor Relations</a>
+      <a href="#">Amazon Devices</a>
+      <a href="#">Amazon Science</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Make Money with Us</h3>
+      <a href="#">Sell products on Amazon</a>
+      <a href="#">Sell on Amazon Business</a>
+      <a href="#">Sell apps on Amazon</a>
+      <a href="#">Become an Affiliate</a>
+      <a href="#">Advertise Your Products</a>
+      <a href="#">Self-Publish with Us</a>
+      <a href="#">Host an Amazon Hub</a>
+      <a href="#">› See More Make Money with Us</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Amazon Payment Products</h3>
+      <a href="#">Amazon Business Card</a>
+      <a href="#">Shop with Points</a>
+      <a href="#">Reload Your Balance</a>
+      <a href="#">Amazon Currency Converter</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Let Us Help You</h3>
+      <a href="#">Amazon and COVID-19</a>
+      <a href="#">Your Account</a>
+      <a href="#">Your Orders</a>
+      <a href="#">Shipping Rates &amp; Policies</a>
+      <a href="#">Returns &amp; Replacements</a>
+      <a href="#">Manage Your Content and Devices</a>
+      <a href="#">Help</a>
+    </div>
+
+  </div>
+
+  <!-- Footer logo row -->
+  <div class="footer-logo-row">
+    <svg width="70" height="22" viewBox="0 0 120 38" xmlns="http://www.w3.org/2000/svg">
+      <text x="0" y="27" font-family="Arial Black, Arial" font-size="26" font-weight="900" fill="#ffffff" letter-spacing="-1">amazon</text>
+      <path d="M12 34 Q58 44 105 34" stroke="#f08804" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div class="footer-selectors">
+    <div class="footer-lang-wrap" id="footerLangWrap">
+  <button class="footer-selector" id="footerLangBtn">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    English
+    <svg width="8" height="6" viewBox="0 0 8 6" fill="#fff"><path d="M0 0l4 6 4-6z"/></svg>
+  </button>
+
+  <!-- Language dropdown -->
+  <div class="footer-lang-dropdown" id="footerLangDropdown">
+    <p class="dropdown-section-title">Change language</p>
+    <label class="radio-option"><input type="radio" name="footer-lang" checked /> English - EN</label>
+    <label class="radio-option"><input type="radio" name="footer-lang" /> español - ES</label>
+    <label class="radio-option"><input type="radio" name="footer-lang" /> العربية - AR</label>
+    <label class="radio-option"><input type="radio" name="footer-lang" /> Deutsch - DE</label>
+    <label class="radio-option"><input type="radio" name="footer-lang" /> עברית - HE</label>
+    <label class="radio-option"><input type="radio" name="footer-lang" /> 한국어 - KO</label>
+    <label class="radio-option"><input type="radio" name="footer-lang" /> português - PT</label>
+    <label class="radio-option"><input type="radio" name="footer-lang" /> 中文 (简体) - ZH</label>
+    <label class="radio-option"><input type="radio" name="footer-lang" /> 中文 (繁體) - ZH</label>
+  </div>
+</div>
+      <button class="footer-selector">
+        PKR &nbsp; Pakistani Rupee
+        <svg width="8" height="6" viewBox="0 0 8 6" fill="#fff"><path d="M0 0l4 6 4-6z"/></svg>
+      </button>
+      <button class="footer-selector">
+        <img src="https://flagcdn.com/w20/us.png" alt="US" style="width:18px;" />
+        United States
+        <svg width="8" height="6" viewBox="0 0 8 6" fill="#fff"><path d="M0 0l4 6 4-6z"/></svg>
+      </button>
+    </div>
+  </div>
+</footer>
+
+<!-- Bottom footer — brands -->
+<div class="footer-bottom">
+  <div class="footer-brands-grid">
+
+    <a href="#" class="brand-item">
+      <strong>Amazon Music</strong>
+      <span>Stream millions of songs</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Amazon Ads</strong>
+      <span>Reach customers wherever they spend their time</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>6pm</strong>
+      <span>Score deals on fashion brands</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>AbeBooks</strong>
+      <span>Books, art &amp; collectibles</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>ACX</strong>
+      <span>Audiobook Publishing Made Easy</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Sell on Amazon</strong>
+      <span>Start a Selling Account</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Veeqo</strong>
+      <span>Shipping Software Inventory Management</span>
+    </a>
+
+    <a href="#" class="brand-item">
+      <strong>Amazon Business</strong>
+      <span>Everything For Your Business</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>AmazonGlobal</strong>
+      <span>Ship Orders Internationally</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Amazon Web Services</strong>
+      <span>Scalable Cloud Computing Services</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Audible</strong>
+      <span>Listen to Books &amp; Original Audio Performances</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Box Office Mojo</strong>
+      <span>Find Movie Box Office Data</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Goodreads</strong>
+      <span>Book reviews &amp; recommendations</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>IMDb</strong>
+      <span>Movies, TV &amp; Celebrities</span>
+    </a>
+
+    <a href="#" class="brand-item">
+      <strong>IMDbPro</strong>
+      <span>Get Info Entertainment Professionals Need</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Kindle Direct Publishing</strong>
+      <span>Indie Digital &amp; Print Publishing Made Easy</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Prime Video Direct</strong>
+      <span>Video Distribution Made Easy</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Shopbop</strong>
+      <span>Designer Fashion Brands</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Woot!</strong>
+      <span>Deals and Shenanigans</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Zappos</strong>
+      <span>Shoes &amp; Clothing</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Ring</strong>
+      <span>Smart Home Security Systems</span>
+    </a>
+
+    <a href="#" class="brand-item"><!-- empty --></a>
+    <a href="#" class="brand-item">
+      <strong>eero WiFi</strong>
+      <span>Stream 4K Video in Every Room</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Blink</strong>
+      <span>Smart Security for Every Home</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>Neighbors App</strong>
+      <span>Real-Time Crime &amp; Safety Alerts</span>
+    </a>
+    <a href="#" class="brand-item">
+      <strong>PillPack</strong>
+      <span>Pharmacy Simplified</span>
+    </a>
+    <a href="#" class="brand-item"><!-- empty --></a>
+    <a href="#" class="brand-item"><!-- empty --></a>
+
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-legal">
+    <a href="#">Conditions of Use</a>
+    <a href="#">Privacy Notice</a>
+    <a href="#">Consumer Health Data Privacy Disclosure</a>
+    <a href="#">Your Ads Privacy Choices</a>
+    <p>© 1996-2026, Amazon.com, Inc. or its affiliates</p>
+  </div>
+
+</div>
+
+</body>
+
+
+</html>
+
